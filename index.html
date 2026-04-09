@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Amarjit Panda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Profile</h1>
+    <h2>Amarjit Panda</h2>
+    <button onclick="toggleMode()">🌙 Toggle Mode</button>
+</header>
+
+<div class="container">
+
+    <!-- About -->
+    <section>
+        <h3>About Me</h3>
+        <p>
+            My name is Amarjit Panda. I am a student of BSc ITM.
+            I enjoy coding, gaming, and exploring new technologies.
+        </p>
+    </section>
+
+    <!-- Subjects -->
+    <section>
+        <h3>Subjects</h3>
+        <ul id="subjects">
+            <li>Computer Fundamentals</li>
+            <li>Mathematics</li>
+            <li>Programming</li>
+            <li>Web Development</li>
+            <li>Data Structures</li>
+        </ul>
+    </section>
+
+    <!-- Goals -->
+    <section>
+        <h3>Goals</h3>
+        <ol>
+            <li>Become a Full Stack Developer</li>
+            <li>Build my own projects</li>
+            <li>Get a high-paying job</li>
+        </ol>
+    </section>
+
+    <!-- Image -->
+    <section>
+        <h3>Profile Image</h3>
+        <img src="https://via.placeholder.com/150" alt="Profile Image">
+    </section>
+
+    <!-- Table -->
+    <section>
+        <h3>Marks</h3>
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>Programming</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>Web Dev</td>
+                <td>88</td>
+            </tr>
+        </table>
+        <button onclick="calculateAverage()">Show Average</button>
+        <p id="avg"></p>
+    </section>
+
+    <!-- Favorite Website -->
+    <section>
+        <h3>Favorite Website</h3>
+        <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia</a>
+    </section>
+
+    <!-- Form -->
+    <section>
+        <h3>Contact Me</h3>
+        <form onsubmit="return validateForm()">
+            <input type="text" id="name" placeholder="Enter Name"><br>
+            <input type="text" id="class" placeholder="Enter Class"><br>
+            <textarea id="message" placeholder="Enter Message"></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
